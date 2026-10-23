@@ -70,7 +70,7 @@ Copy an existing card when adding a paper:
   - `*` marks equal contribution, following the user's CV: Wang, Zhao and Xia on PHAT-JeT; Wang and Zhao on SAL-T; Katel, Li and Zhao on J-JEPA; the first four authors on IDM.
   - Do not reorder authors to match the CV.
   - Roles shown: co-first author (PHAT-JeT, IDM, SAL-T, J-JEPA), first author (PULSE, Pretraining), sole author (SBA), mentored project (MoE, φ⁴).
-- **MoE paper:** on arXiv (2610.02701) since 2026-10-02; accepted at ML4PS @ NeurIPS 2026, per the user on 2026-10-13. The card venue reads "ML4PS @ NeurIPS 2026", and one Oct 2026 News item covers both the arXiv release and the acceptance.
+- **MoE paper:** on arXiv (2610.02701) since 2026-10-02; accepted at ML4PS 2026, per the user on 2026-10-13. ML4PS 2026 is independent of NeurIPS, so write "ML4PS 2026", never "ML4PS @ NeurIPS 2026". Earlier editions (2024, 2025) were NeurIPS workshops and keep "@ NeurIPS". The card venue reads "ML4PS 2026", and one Oct 2026 News item covers both the arXiv release and the acceptance.
   - Co-first authors (marked `*`) are the user's mentees Kaushik Pendiyala, Haris Zia and Trevin Lee; Zihan is 6th of 11.
   - The card shows the full author list, arXiv and code links (github.com/kpendiyala/MPT), and the role "Mentored project".
 - **Information-Loss Audit paper:** taken down at the user's request (2026-10). Do not re-add it unless the user asks; its card and `assets/figs/audit.png` were removed.
