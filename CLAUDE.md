@@ -96,7 +96,7 @@ Copy an existing card when adding a paper:
   - φ⁴ 2605.01145
   - Sparse attention 2512.00210
   - MoE 2610.02701
-  - RINO 2610.15919: Zihan is 6th of 9, labelled "Preprint · 2026"; its arXiv comment names no venue. The source uses the ICLR 2027 template, so don't claim a venue.
+  - RINO 2610.15919: Zihan is 6th of 9. Accepted at NeurIPS 2026 main track, per the user on 2026-12-08 ([OpenReview](https://openreview.net/forum?id=AcrP0wGLpF)); the card venue reads "NeurIPS 2026" and links OpenReview and arXiv. Swap in the proceedings link when it exists.
   - Metadata: `https://export.arxiv.org/api/query?id_list=...`
   - LaTeX source with the original figures: `https://arxiv.org/e-print/<id>`
 - **Not on arXiv:** SBA, IDM (COLM 2026, [OpenReview](https://openreview.net/forum?id=qgZtkgTwrJ), project page idmath.github.io), and Deep-Reproducer (DL4C @ NeurIPS 2025, OpenReview).
