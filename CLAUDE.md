@@ -31,13 +31,14 @@ Personal academic site for Zihan Zhao (Ph.D. candidate, UC San Diego and CERN; a
 2. **`#research`, "Selected work":** a `grid--2` of large cards, in this order:
    - `lclm`: Structure Before Attention
    - `phatjet`
+   - `rino`: promoted from More research by the user on 2026-12-08
    - `idm`
    - `pulse`
 3. **`#news`:** newest first, dated by month (`<time datetime="YYYY-MM">Mon YYYY</time>`). The user supplied the months in 2026-10 and asked to drop the reviewing item; reviewing stays under Service.
    - A News item can carry a photo: use `<div>` instead of `<span>` for the text, then add `<a class="news-photo" href="IMG"><img src="IMG" alt="..." data-caption="..." loading="lazy"></a>`. Clicking it opens the full-size view; `data-caption` sets the caption there.
    - Store photos as `assets/img/news/<event>.jpg`, about 1400px wide, JPEG quality 82. Strip EXIF before committing, since phone photos can carry GPS.
    - First such item: the COLM 2026 Ill-Defined Math poster (Oct 2026, San Francisco).
-4. **`#more`, "More research":** a `grid--3` of smaller cards (eight), in this order: `moe`, `rino`, `salt`, `pretrain`, `deeprepro`, `sparse`, `jjepa`, `phi4`.
+4. **`#more`, "More research":** a `grid--3` of smaller cards (seven), in this order: `moe`, `salt`, `pretrain`, `deeprepro`, `sparse`, `jjepa`, `phi4`.
 5. **`#experience`:** Futurewei and education in the left column; Toolkit, Mentoring and Service in the right.
 6. **`#talks`:** six linked entries, newest first, reading down the left column and then the right.
 
@@ -61,7 +62,7 @@ Copy an existing card when adding a paper:
 
 ## Content decisions the user has made (keep them)
 
-- **Selected work** is SBA, PHAT-JeT, IDM and PULSE. The user swapped PULSE in for SAL-T.
+- **Selected work** is SBA, PHAT-JeT, RINO, IDM and PULSE. The user swapped PULSE in for SAL-T, and added RINO after its NeurIPS 2026 acceptance.
 - **Structure Before Attention (SBA):**
   - Zihan is the **sole author**, and the card shows "Sole author" with no venue: the user asked to remove "ICLR 2027".
   - The full title is "Structure Before Attention: A Zero-Initialized Convolution Recovers Windowed Language-Model Quality".
