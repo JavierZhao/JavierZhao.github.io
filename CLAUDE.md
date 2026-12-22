@@ -147,7 +147,7 @@ Copy an existing card when adding a paper:
     - the UCSD directory, OpenReview, InspireHEP and the CV
   - The Search Console sitemap shows "Couldn't fetch". The file is valid; this is a known pending state on github.io sites.
 - **Google Scholar:** the profile `scholar.google.com/citations?user=tXQZ5MwAAAAJ` is the user's. It is verified with a ucsd.edu email, and its homepage field already links here. It is listed in the JSON-LD `sameAs` only, not as a visible link: the user decided on 2026-12-22 to keep it that way; its top entries are large CMS collaboration papers.
-- **SAL-T:** the card reads "In preparation · PRX Intelligence" (grey), per the user on 2026-12-22; it was "Under review" before. Update it when the manuscript is submitted or decided.
+- **SAL-T:** the card reads "Preprint · 2025" (grey). On 2026-12-22 the user decided not to submit it to PRX Intelligence; it stays on arXiv. Earlier labels were "Under review" and "In preparation · PRX Intelligence".
 - **SBA:** add a paper link if it becomes public.
 - **PHAT-JeT:** swap in the NeurIPS 2026 proceedings link when it exists.
 - **PULSE author order:** the workshop's accepted-paper list has Zhao, Pendiyala, Yan, Mortazavi. The site follows arXiv: Zhao, Pendiyala, Mortazavi, Yan. Change it only if the user asks.
