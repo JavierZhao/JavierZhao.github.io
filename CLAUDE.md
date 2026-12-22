@@ -64,13 +64,13 @@ Copy an existing card when adding a paper:
 
 - **Selected work** is SBA, PHAT-JeT, RINO, IDM and PULSE. The user swapped PULSE in for SAL-T, and added RINO after its NeurIPS 2026 acceptance.
 - **Structure Before Attention (SBA):**
-  - Zihan is the **sole author**, and the card shows "Sole author" with no venue: the user asked to remove "ICLR 2027".
+  - The card shows "Ongoing work" (grey) with no venue. On 2026-12-22 the user asked to stop calling it sole-author work. Update the author list when the user supplies it.
   - The full title is "Structure Before Attention: A Zero-Initialized Convolution Recovers Windowed Language-Model Quality".
   - The numbers come from the paper's abstract (2.1% vs 0.6%, within 0.16%), not from the resume.
 - **Author order follows the published version** (arXiv or proceedings), with the user's own name in bold as `Z. Zhao`.
   - `*` marks equal contribution, following the user's CV: Wang, Zhao and Xia on PHAT-JeT; Wang and Zhao on SAL-T; Katel, Li and Zhao on J-JEPA; the first four authors on IDM.
   - Do not reorder authors to match the CV.
-  - Roles shown: co-first author (PHAT-JeT, IDM, SAL-T, J-JEPA), first author (PULSE, Pretraining), sole author (SBA), mentored project (MoE, φ⁴).
+  - Roles shown: co-first author (PHAT-JeT, IDM, SAL-T, J-JEPA), first author (PULSE, Pretraining), mentored project (MoE, φ⁴).
 - **MoE paper:** on arXiv (2610.02701) since 2026-10-02; accepted at ML4PS 2026, per the user on 2026-10-13. ML4PS 2026 is independent of NeurIPS, so write "ML4PS 2026", never "ML4PS @ NeurIPS 2026". Earlier editions (2024, 2025) were NeurIPS workshops and keep "@ NeurIPS". The card venue reads "ML4PS 2026", and one Oct 2026 News item covers both the arXiv release and the acceptance.
   - Co-first authors (marked `*`) are the user's mentees Kaushik Pendiyala, Haris Zia and Trevin Lee; Zihan is 6th of 11.
   - The card shows the full author list, arXiv and code links (github.com/kpendiyala/MPT), and the role "Mentored project".
