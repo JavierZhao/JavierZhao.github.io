@@ -29,8 +29,8 @@ Personal academic site for Zihan Zhao (Ph.D. candidate, UC San Diego and CERN; a
    - The one-sentence thesis is a `<p class="thesis">`, styled large.
    - Then a short bio, links (Email, CV, GitHub, LinkedIn, InspireHEP) and the photo.
 2. **`#research`, "Selected work":** a `grid--2` of large cards, in this order:
+   - `phatjet`: first since 2026-12-22, at the user's request
    - `lclm`: Structure Before Attention
-   - `phatjet`
    - `rino`: promoted from More research by the user on 2026-12-08
    - `idm`
    - `pulse`
@@ -62,7 +62,7 @@ Copy an existing card when adding a paper:
 
 ## Content decisions the user has made (keep them)
 
-- **Selected work** is SBA, PHAT-JeT, RINO, IDM and PULSE. The user swapped PULSE in for SAL-T, and added RINO after its NeurIPS 2026 acceptance.
+- **Selected work** is PHAT-JeT, SBA, RINO, IDM and PULSE. The user swapped PULSE in for SAL-T, and added RINO after its NeurIPS 2026 acceptance.
 - **Structure Before Attention (SBA):**
   - The card shows "Ongoing work" (grey) with no venue. On 2026-12-22 the user asked to stop calling it sole-author work. Update the author list when the user supplies it.
   - The full title is "Structure Before Attention: A Zero-Initialized Convolution Recovers Windowed Language-Model Quality".
@@ -146,7 +146,7 @@ Copy an existing card when adding a paper:
     - a link from the Duarte group people page (it currently has no personal links for anyone)
     - the UCSD directory, OpenReview, InspireHEP and the CV
   - The Search Console sitemap shows "Couldn't fetch". The file is valid; this is a known pending state on github.io sites.
-- **Google Scholar:** the profile `scholar.google.com/citations?user=tXQZ5MwAAAAJ` is the user's. It is verified with a ucsd.edu email, and its homepage field already links here. It is listed in the JSON-LD `sameAs` only, not as a visible link, until the user decides; its top entries are large CMS collaboration papers.
+- **Google Scholar:** the profile `scholar.google.com/citations?user=tXQZ5MwAAAAJ` is the user's. It is verified with a ucsd.edu email, and its homepage field already links here. It is listed in the JSON-LD `sameAs` only, not as a visible link: the user decided on 2026-12-22 to keep it that way; its top entries are large CMS collaboration papers.
 - **SAL-T:** the card reads "In preparation · PRX Intelligence" (grey), per the user on 2026-12-22; it was "Under review" before. Update it when the manuscript is submitted or decided.
 - **SBA:** add a paper link if it becomes public.
 - **PHAT-JeT:** swap in the NeurIPS 2026 proceedings link when it exists.

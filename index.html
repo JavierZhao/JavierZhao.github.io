@@ -73,14 +73,6 @@
     <h2>Selected work<small>Architecture, training, and evaluation. * denotes equal contribution.</small></h2>
     <div class="grid grid--2">
 
-      <article class="card" id="lclm">
-        <div class="fig"><img src="assets/figs/lclm.png" alt="Two panels: the convolution's perplexity gain grows with context length under windowed attention, and tracks the window penalty across window sizes at 8k context." loading="lazy"></div>
-        <div class="meta"><span class="venue venue--review">Ongoing work</span></div>
-        <h3>Structure Before Attention: A Zero-Initialized Convolution Recovers Windowed Language-Model Quality</h3>
-        <p class="authors"><b>Z. Zhao</b></p>
-        <p class="sum">Sliding-window attention makes long context cheaper but costs perplexity. A small zero-initialized convolution before attention cuts perplexity by 2.1% at 8k context with windowed attention, versus 0.6% with dense attention, and the windowed model lands within 0.16% of its dense counterpart. Paired-seed attribution (identical init, data order, and eval batches) resolves these sub-1% effects below seed variance.</p>
-      </article>
-
       <article class="card" id="phatjet">
         <div class="fig"><img src="assets/figs/phatjet.png" alt="PHAT-JeT: geometric message passing on the detector grid, and hierarchical attention with local attention inside patches and global attention across patch tokens." loading="lazy"></div>
         <div class="meta"><span class="venue">NeurIPS 2026</span><span class="role">Co-first author</span></div>
@@ -88,6 +80,14 @@
         <p class="authors">A. Wang*, <b>Z. Zhao*</b>, A. Xia*, C. Sun, A. Gandrakota, J. Ngadiuba, R. Cavanaugh, J. Duarte</p>
         <p class="sum">Exact attention within small patches, global communication through hierarchical patch tokens, and geometric message passing for local structure. Cuts attention from O(N²) to O(N) and reaches state-of-the-art accuracy at ~6.4k parameters, targeting microsecond-latency inference.</p>
         <div class="plinks"><a href="https://arxiv.org/abs/2605.21789">arXiv</a><a href="https://github.com/aaronw5/PHAT-JeT">Code</a></div>
+      </article>
+
+      <article class="card" id="lclm">
+        <div class="fig"><img src="assets/figs/lclm.png" alt="Two panels: the convolution's perplexity gain grows with context length under windowed attention, and tracks the window penalty across window sizes at 8k context." loading="lazy"></div>
+        <div class="meta"><span class="venue venue--review">Ongoing work</span></div>
+        <h3>Structure Before Attention: A Zero-Initialized Convolution Recovers Windowed Language-Model Quality</h3>
+        <p class="authors"><b>Z. Zhao</b></p>
+        <p class="sum">Sliding-window attention makes long context cheaper but costs perplexity. A small zero-initialized convolution before attention cuts perplexity by 2.1% at 8k context with windowed attention, versus 0.6% with dense attention, and the windowed model lands within 0.16% of its dense counterpart. Paired-seed attribution (identical init, data order, and eval batches) resolves these sub-1% effects below seed variance.</p>
       </article>
 
       <article class="card" id="rino">
