@@ -98,6 +98,7 @@ Copy an existing card when adding a paper:
   - Sparse attention 2512.00210
   - MoE 2610.02701
   - RINO 2610.15919: Zihan is 6th of 9. Accepted at NeurIPS 2026 main track, per the user on 2026-12-08 ([OpenReview](https://openreview.net/forum?id=AcrP0wGLpF)); the card venue reads "NeurIPS 2026" and links OpenReview and arXiv. Swap in the proceedings link when it exists.
+  - FastML roadmap 2612.37467 ("Fast Machine Learning for Science: A Community Vision", about 260 authors, submitted to PRX Intelligence): News item only, no card, added 2026-12-24. The user wrote a short piece on PHAT-JeT in it.
   - Metadata: `https://export.arxiv.org/api/query?id_list=...`
   - LaTeX source with the original figures: `https://arxiv.org/e-print/<id>`
 - **Not on arXiv:** SBA, IDM (COLM 2026, [OpenReview](https://openreview.net/forum?id=qgZtkgTwrJ), project page idmath.github.io), and Deep-Reproducer (DL4C @ NeurIPS 2025, OpenReview).
